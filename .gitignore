@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+research_agent.db
+logs/
+*.sqlite
+*.db
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
