@@ -1,4 +1,4 @@
-# ResearchOS (Python Research Agent)
+# Research agent (Python Research Agent)
 
 A modular Python research agent that discovers recent arXiv papers, deduplicates them, filters them by configured research interests, summarizes relevant papers (LLM optional), stores results in SQLite, and generates structured research digests.
 
